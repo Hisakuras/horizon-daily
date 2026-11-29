@@ -120,6 +120,83 @@
         "category": "cuda",
         "profile": "tech-blog",
         "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Smart Passive Income (副业赚钱)",
+        "url": "https://www.smartpassiveincome.com/feed/",
+        "enabled": true,
+        "category": "side-hustle",
+        "profile": "finance-news"
+      },
+      {
+        "name": "Niche Pursuits (副业赚钱)",
+        "url": "https://nichepursuits.com/feed/",
+        "enabled": true,
+        "category": "side-hustle",
+        "profile": "finance-news"
+      },
+      {
+        "name": "WeWorkRemotely (远程工作)",
+        "url": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "enabled": true,
+        "category": "remote-work",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Remotive (远程工作)",
+        "url": "https://remotive.com/remote-jobs/feed",
+        "enabled": true,
+        "category": "remote-work",
+        "profile": "tech-news"
+      },
+      {
+        "name": "How-To Geek (工具技巧)",
+        "url": "https://www.howtogeek.com/feed/",
+        "enabled": true,
+        "category": "tool-tips",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "MakeUseOf (工具技巧)",
+        "url": "https://www.makeuseof.com/feed/",
+        "enabled": true,
+        "category": "tool-tips",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Lifehacker (工具技巧)",
+        "url": "https://lifehacker.com/feed/",
+        "enabled": true,
+        "category": "tool-tips",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Julia Evans (工具技巧)",
+        "url": "https://jvns.ca/atom.xml",
+        "enabled": true,
+        "category": "tool-tips",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "Cointelegraph (加密市场)",
+        "url": "https://cointelegraph.com/rss",
+        "enabled": true,
+        "category": "crypto",
+        "profile": "finance-news"
+      },
+      {
+        "name": "The Block (加密市场)",
+        "url": "https://www.theblock.co/rss.xml",
+        "enabled": true,
+        "category": "crypto",
+        "profile": "finance-news"
+      },
+      {
+        "name": "Decrypt (加密市场)",
+        "url": "https://decrypt.co/feed",
+        "enabled": true,
+        "category": "crypto",
+        "profile": "finance-news"
       }
     ],
     "reddit": {
@@ -179,7 +256,7 @@
   },
   "digest": {
     "max_items": 25,
-    "profile_order": ["tech-news", "tech-blog"],
+    "profile_order": ["tech-news", "finance-news", "tech-blog"],
     "category_groups": {},
     "default_group": "other",
     "default_group_limit": null
